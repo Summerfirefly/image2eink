@@ -1,5 +1,6 @@
 .cache/
 .kdev4/
+.idea/
 build/
 test-sample/
 *.kdev4
